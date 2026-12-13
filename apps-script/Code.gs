@@ -57,7 +57,7 @@ function setup() {
 
 function styleHeader_(sh, n) {
   sh.setFrozenRows(1);
-  sh.getRange(1, 1, 1, n).setFontWeight("bold").setBackground("#0f2a44").setFontColor("#ffffff");
+  sh.getRange(1, 1, 1, n).setFontWeight("bold").setBackground("#1f2329").setFontColor("#ffffff");
 }
 function safeAlert_(m) { try { SpreadsheetApp.getUi().alert(m); } catch (e) { Logger.log(m); } }
 

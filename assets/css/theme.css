@@ -1,22 +1,22 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
 /* PHONE DOCTOR THEME - change colours and font here only.
-   The logo file is assets/img/logo.svg (and favicon.svg). */
+   The logo files are assets/img/logo.svg, logo-dark.svg and favicon.svg. */
 :root{
-  --brand:#0e9f8e;        /* main colour */
-  --brand-dark:#0a7a6d;
-  --ink:#0f2a44;          /* dark text / header */
-  --accent:#ff6b35;       /* sale tags, highlights */
-  --brand-soft:#e7f6f4;   /* light tint of brand for icon boxes */
-  --hero-mid:#123b5e;
-  --hero-highlight:#6ee7d8;
-  --footer-text:#cdd8e3;
-  --bg:#f5f8fa;
+  --brand:#ff6a13;        /* Doctor Orange: buttons, highlights */
+  --brand-dark:#d9530a;   /* orange for hover and text on white */
+  --brand-soft:#fff0e6;   /* light orange tint for icon boxes */
+  --ink:#1f2329;          /* Charcoal: header, footer, headings */
+  --accent:#ff6a13;       /* sale tags */
+  --hero-mid:#2b3038;
+  --hero-highlight:#ff8a45;
+  --footer-text:#c9cdd3;
+  --bg:#f4f5f7;           /* light grey page background */
   --card:#ffffff;
-  --muted:#5b6b7b;
-  --line:#e2e8ee;
+  --muted:#5c6470;
+  --line:#e3e5e9;
   --danger:#d64545;
   --ok:#1f9d55;
   --radius:14px;
-  --shadow:0 2px 10px rgba(15,42,68,.07);
-  --font:"Poppins","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+  --shadow:0 2px 10px rgba(31,35,41,.07);
+  --font:"Inter","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
 }

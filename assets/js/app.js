@@ -68,7 +68,7 @@
     head.innerHTML =
       (LIVE ? "" : '<div class="preview-bar">Preview mode: sample products and prices. Orders are not saved until the Google Sheet is connected.</div>') +
       '<div class="container nav">' +
-      '<a class="logo" href="index.html" aria-label="' + esc(C.shopName) + ' home"><img src="assets/img/logo.svg" alt="" onerror="this.remove()"><span class="logo-text">Phone <span>Doctor</span></span></a>' +
+      '<a class="logo" href="index.html" aria-label="' + esc(C.shopName) + ' home"><img src="assets/img/logo.svg" alt="' + esc(C.shopName) + '" width="211" height="40" onerror="this.outerHTML=\'<span class=logo-text>Phone <span>Doctor</span></span>\'"></a>' +
       '<ul class="nav-links" id="navLinks">' + nav + "</ul>" +
       '<div class="nav-actions"><button class="cart-btn" type="button" data-open-cart aria-label="Open cart">🛒 <span class="cart-count" id="cartCount">0</span></button>' +
       '<button class="menu-toggle" type="button" aria-label="Menu" id="menuToggle">☰</button></div></div>';
@@ -81,7 +81,7 @@
     var foot = document.createElement("footer");
     foot.className = "site-footer";
     foot.innerHTML = '<div class="container"><div class="footer-grid">' +
-      "<div><h4>" + esc(C.shopName) + "</h4><p>" + esc(C.tagline) + ". Repairs for Android, iPhone and keypad phones, and accessories at fair prices.</p><p>📍 " + esc(C.address) + ", " + esc(C.city) + "</p></div>" +
+      '<div><img class="footer-logo" src="assets/img/logo-dark.svg" alt="' + esc(C.shopName) + '" width="210" height="40"><p>' + esc(C.tagline) + ". Repairs for Android, iPhone and keypad phones, and accessories at fair prices.</p><p>📍 " + esc(C.address) + ", " + esc(C.city) + "</p></div>" +
       '<div><h4>Pages</h4><ul><li><a href="repairs.html">Book a repair</a></li><li><a href="shop.html">Shop accessories</a></li><li><a href="contact.html">Contact & hours</a></li></ul></div>' +
       "<div><h4>Contact</h4><ul><li>📞 " + esc(C.phoneDisplay) + '</li><li><a href="' + waLink("Assalam o Alaikum, I have a question.") + '" target="_blank" rel="noopener">💬 WhatsApp us</a></li>' + social + "</ul></div>" +
       '</div><div class="copy">© ' + new Date().getFullYear() + " " + esc(C.shopName) + ". All rights reserved.</div></div>";
