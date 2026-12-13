@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Checkout | Phone Doctor</title>
+<meta name="description" content="Place your order with Phone Doctor. Cash on delivery or pick up from the shop.">
+<meta name="theme-color" content="#0f2a44">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/theme.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="checkout">
+<div class="page-hero"><div class="container"><h1>Checkout</h1><p>Pay cash when you receive your order, or when you pick it up.</p></div></div>
+<main>
+<section style="padding-top:28px">
+  <div class="container split">
+    <div class="card">
+      <div id="orderDone" class="hidden">
+        <div class="alert alert-ok"><b>Thank you! Your order is placed.</b><br>Order number: <b id="orderId"></b><br>Total to pay: <b id="orderTotal"></b><br>We will call or WhatsApp you to confirm.</div>
+        <p id="orderPreviewNote" class="alert alert-info hidden" style="margin-top:12px">Preview mode: this order was not saved. It is only sent if you press the WhatsApp button.</p>
+        <p>To get a faster reply, send your order to us on WhatsApp as well:</p>
+        <a class="btn btn-wa btn-block" id="orderWa" target="_blank" rel="noopener" href="#">💬 Send order on WhatsApp</a>
+        <p style="text-align:center"><a href="shop.html">Continue shopping</a></p>
+      </div>
+      <form class="form" id="checkoutForm" novalidate>
+        <h2 style="margin:0">Your details</h2>
+        <div class="two">
+          <div><label for="cName">Full name</label><input id="cName" name="name" required autocomplete="name"></div>
+          <div><label for="cPhone">Mobile number</label><input id="cPhone" name="phone" required inputmode="tel" placeholder="0300 1234567" autocomplete="tel"></div>
+        </div>
+        <div>
+          <label>How do you want it?</label>
+          <div class="radio-group">
+            <label><input type="radio" name="fulfilment" value="delivery" checked> Home delivery</label>
+            <label><input type="radio" name="fulfilment" value="pickup"> Pick up from shop</label>
+          </div>
+          <p class="hint" id="deliveryNote"></p>
+        </div>
+        <div id="addressFields" class="form">
+          <div><label for="cAddress">Full address</label><textarea id="cAddress" name="address" data-req placeholder="House / street / area / nearby landmark" autocomplete="street-address"></textarea></div>
+          <div><label for="cCity">City</label><input id="cCity" name="city" data-req autocomplete="address-level2"></div>
+        </div>
+        <div>
+          <label>Payment</label>
+          <div class="radio-group"><label><input type="radio" name="payment" value="cash" checked> Cash on delivery / at pick-up</label></div>
+        </div>
+        <div><label for="cNotes">Note (optional)</label><textarea id="cNotes" name="notes" placeholder="e.g. phone model for the cover or glass: Galaxy A15"></textarea></div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <div id="checkoutMsg" class="hidden" role="status"></div>
+        <button class="btn btn-primary btn-block" id="placeOrder" type="submit">Place order</button>
+      </form>
+    </div>
+    <div class="card">
+      <h2 style="margin-top:0">Order summary</h2>
+      <div id="summary"></div>
+    </div>
+  </div>
+</section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

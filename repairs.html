@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phone Repairs | Phone Doctor</title>
+<meta name="description" content="Book a phone repair at Phone Doctor: screen, battery, charging port, water damage and software for Android, iPhone and keypad phones.">
+<meta name="theme-color" content="#0f2a44">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/theme.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="repairs">
+<div class="page-hero"><div class="container"><h1>Phone repairs</h1><p>Android, iPhone and keypad phones. We check your phone and tell you the price before we start.</p></div></div>
+<main>
+<section>
+  <div class="container">
+    <h2 class="section-title">What we repair</h2>
+    <p class="section-sub">Not on the list? Ask us. If it can be fixed, we'll fix it.</p>
+    <div class="split">
+      <ul class="repair-list">
+        <li><span class="ri">📱</span><div><strong>Screen and touch</strong><span>Cracked glass, black screen, lines, touch not working.</span></div></li>
+        <li><span class="ri">🔋</span><div><strong>Battery</strong><span>Drains fast, swollen, phone turns off on its own.</span></div></li>
+        <li><span class="ri">🔌</span><div><strong>Charging port</strong><span>Loose cable, slow or no charging.</span></div></li>
+        <li><span class="ri">💧</span><div><strong>Water damage</strong><span>Phone fell in water. Switch it off and bring it in quickly.</span></div></li>
+        <li><span class="ri">🔊</span><div><strong>Speaker, mic and earpiece</strong><span>Low sound, no sound, caller can't hear you.</span></div></li>
+      </ul>
+      <ul class="repair-list">
+        <li><span class="ri">📷</span><div><strong>Camera</strong><span>Blurry, cracked lens, camera not opening.</span></div></li>
+        <li><span class="ri">⚙️</span><div><strong>Software</strong><span>Hanging, stuck on logo, updates, slow phone.</span></div></li>
+        <li><span class="ri">🔘</span><div><strong>Buttons and keypads</strong><span>Power and volume keys, keypad phone buttons.</span></div></li>
+        <li><span class="ri">📶</span><div><strong>Signal and SIM</strong><span>No service, SIM not reading, network problems.</span></div></li>
+        <li><span class="ri">🧰</span><div><strong>Dead phones</strong><span>Not turning on at all? Bring it for a check-up.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="container grid grid-3">
+    <div class="card" id="android"><div class="icon-badge" data-icon="android"></div><h3>Android</h3><p>Samsung, Xiaomi / Redmi, Infinix, Tecno, Oppo, Vivo, Realme, Huawei, Nokia and others.</p></div>
+    <div class="card" id="iphone"><div class="icon-badge" data-icon="iphone"></div><h3>iPhone</h3><p>Older and newer iPhone models. Screens, batteries, charging, cameras and more.</p></div>
+    <div class="card" id="keypad"><div class="icon-badge" data-icon="keypad"></div><h3>Keypad phones</h3><p>Nokia, Itel, QMobile, Vgotel and other feature phones.</p></div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="container split">
+    <div>
+      <h2 style="margin-top:0">Book a repair or get a quote</h2>
+      <p>Fill in the form and we'll call or WhatsApp you with a price. Nothing is charged until you agree.</p>
+      <ol>
+        <li>Tell us your phone model and the problem.</li>
+        <li>We reply with a price and time.</li>
+        <li>Bring the phone to the shop and collect it when it's ready.</li>
+      </ol>
+      <p><a class="btn btn-wa" data-wa="Assalam o Alaikum, I want a repair quote. Model: ... Problem: ...">💬 Prefer WhatsApp? Message us</a></p>
+    </div>
+    <div class="card">
+      <form class="form" id="repairForm" novalidate>
+        <div class="two">
+          <div><label for="rName">Your name</label><input id="rName" name="name" required autocomplete="name"></div>
+          <div><label for="rPhone">Mobile number</label><input id="rPhone" name="phone" required inputmode="tel" placeholder="0300 1234567" autocomplete="tel"></div>
+        </div>
+        <div class="two">
+          <div><label for="rType">Phone type</label>
+            <select id="rType" name="phoneType" required><option>Android</option><option>iPhone</option><option>Keypad phone</option><option>Tablet</option><option>Other</option></select></div>
+          <div><label for="rModel">Brand and model</label><input id="rModel" name="model" required placeholder="e.g. Redmi Note 13"></div>
+        </div>
+        <div><label for="rProblem">Problem</label>
+          <select id="rProblem" name="problem" required>
+            <option>Screen / touch</option><option>Battery</option><option>Charging port</option><option>Water damage</option><option>Speaker / mic</option>
+            <option>Camera</option><option>Software / hanging</option><option>Buttons / keypad</option><option>Signal / SIM</option><option>Not turning on</option><option>Other</option>
+          </select></div>
+        <div class="two">
+          <div><label for="rVisit">How</label>
+            <select id="rVisit" name="visit"><option>I will bring it to the shop</option><option>Just a price quote for now</option></select></div>
+          <div><label for="rDate">Preferred day (optional)</label><input id="rDate" name="date" type="date"></div>
+        </div>
+        <div><label for="rDetails">Anything else? (optional)</label><textarea id="rDetails" name="details" placeholder="e.g. fell down yesterday, screen is black but phone rings"></textarea></div>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+        <button class="btn btn-primary" id="repairBtn" type="submit">Send repair request</button>
+        <div id="repairMsg" class="hidden" role="status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

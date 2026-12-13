@@ -1,0 +1,38 @@
+id,name,category,price,compare_price,stock,image,description,active,featured
+EB-01,Wireless Earbuds (Basic),earbuds,2499,2999,15,,Bluetooth 5.3 earbuds with charging case and touch controls.,yes,yes
+EB-02,Wireless Earbuds with ANC,earbuds,5999,6999,8,,"Active noise cancelling, low-latency gaming mode, about 5 hours per charge.",yes,yes
+EB-03,Neckband Bluetooth Earphones,earbuds,1899,,12,,"Magnetic earpieces, long battery, ideal for gym and travel.",yes,no
+HF-01,Wired Handsfree 3.5mm,handsfree,399,,40,,Clear sound with mic and call button. Fits phones with a 3.5mm jack.,yes,no
+HF-02,Type-C Wired Handsfree,handsfree,799,,20,,For phones without a headphone jack. In-line mic and volume keys.,yes,no
+HP-01,Over-Ear Wireless Headphones,headphones,3999,4499,6,,"Foldable, soft ear cushions, Bluetooth and AUX cable support.",yes,yes
+CH-01,20W USB-C Fast Charger,chargers,1499,1799,25,,PD fast charging for iPhone and Android. Adapter only.,yes,yes
+CH-02,33W Dual Port Charger with Cable,chargers,2299,,18,,"USB-A plus USB-C ports, cable included.",yes,no
+CH-03,Standard 10W Charger (Micro USB),chargers,699,,30,,Simple everyday charger for older Android and keypad phones.,yes,no
+CH-04,Keypad Phone Charger (Small Pin),chargers,349,,25,,Charger for most keypad / feature phones.,yes,no
+CB-01,USB-C to USB-C Cable 1m,cables,599,,40,,Supports fast charging and data transfer.,yes,no
+CB-02,USB to Lightning Cable 1m,cables,699,,35,,For iPhone charging and sync.,yes,no
+CB-03,Braided 3-in-1 Cable,cables,899,,20,,"Type-C, Lightning and Micro USB heads in one cable.",yes,no
+SP-01,Tempered Glass (most models),screen-protectors,299,,100,,"9H hardness, bubble-free. Free fitting at the shop.",yes,yes
+SP-02,Privacy Tempered Glass,screen-protectors,699,,30,,Hides your screen from side angles.,yes,no
+SP-03,Full-Glue Edge-to-Edge Glass,screen-protectors,499,,50,,Covers the full screen including curved edges on many models.,yes,no
+SP-04,Camera Lens Protector,screen-protectors,349,,40,,Protects the rear camera glass from scratches.,yes,no
+BC-01,Clear Jelly Case (soft silicone),back-covers,299,,80,,Transparent soft back cover. Ask for your model.,yes,yes
+BC-02,Shockproof Back Cover,back-covers,799,,40,,Reinforced corners for drop protection.,yes,no
+BC-03,Matte Silicone Case,back-covers,699,,35,,Soft-touch finish with microfibre lining.,yes,no
+BC-04,Magnetic Clear Case (MagSafe style),back-covers,1499,,15,,Clear case with magnetic ring for iPhone.,yes,no
+PB-01,Power Bank 10000mAh,power-banks,3499,3999,14,,Slim power bank with USB-C input and output.,yes,yes
+PB-02,Power Bank 20000mAh Fast Charge,power-banks,5999,6499,8,,"22.5W fast charging, charges two phones at once.",yes,no
+PB-03,Magnetic Wireless Power Bank 5000mAh,power-banks,4999,,0,,Snaps on the back of magnetic phones. Shown as out of stock to test the site.,yes,no
+SW-01,Smart Watch (calling),smart-watches,5499,6499,7,,"Bluetooth calling, heart rate and step tracking.",yes,yes
+SW-02,Fitness Band,smart-watches,2999,,10,,"Steps, sleep and notifications. Up to 10 days battery.",yes,no
+CA-01,Car Phone Holder (Air Vent),car,999,,20,,One-hand mount for the car air vent.,yes,no
+CA-02,Car Charger Dual USB,car,899,,20,,Fast charging in the car for two phones.,yes,no
+HS-01,Foldable Desk Phone Stand,holders,499,,30,,Adjustable angle for video calls and watching.,yes,no
+HS-02,Selfie Stick with Tripod,holders,1499,,12,,"Bluetooth remote, extends for group photos.",yes,no
+HS-03,Pop Socket / Ring Holder,holders,249,,50,,Better grip and works as a stand.,yes,no
+SK-01,Portable Bluetooth Speaker,speakers,2499,2999,10,,Compact speaker with loud sound and FM/USB support.,yes,no
+MC-01,Memory Card 64GB,memory,1799,,20,,"microSD card with adapter, for phones and cameras.",yes,no
+MC-02,USB OTG Adapter (Type-C),memory,299,,40,,Connect a USB drive or keyboard to your phone.,yes,no
+OT-01,Ring Light 10 inch with Stand,other,2999,,6,,Three light modes for videos and photos.,yes,no
+OT-02,Waterproof Phone Pouch,other,399,,25,,Keeps your phone dry near water or in the rain.,yes,no
+OT-03,Phone Cleaning Kit,other,349,,30,,"Screen spray, cloth and port-cleaning brush.",yes,no
